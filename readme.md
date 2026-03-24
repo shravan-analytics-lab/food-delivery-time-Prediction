@@ -1,4 +1,5 @@
 # 🚚 Delivery Time Prediction using Machine Learning
+![Dashboard Preview](asset/output1.png)
 
 ## 📌 Project Overview
 
