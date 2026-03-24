@@ -82,6 +82,7 @@ EDA was performed to understand patterns and relationships in the dataset.
 ### 🔹 Key Insights
 
 #### 1. Orders by Time of Day
+![Dashboard Preview](asset/barchart.png)
 
 * Morning → Highest orders
 * Evening → High activity
@@ -93,6 +94,7 @@ EDA was performed to understand patterns and relationships in the dataset.
 ---
 
 #### 2. Weather Distribution
+![Dashboard Preview](asset/piechart.png)
 
 * Clear → ~48% (dominant)
 * Rainy → ~21%
@@ -103,6 +105,7 @@ EDA was performed to understand patterns and relationships in the dataset.
 ---
 
 #### 3. Feature Distribution
+![Dashboard Preview](asset/histogram.png)
 
 * Numerical features are well distributed
 * No extreme skewness observed
@@ -177,36 +180,16 @@ Estimated Delivery Time (in minutes)
 
 ---
 
-## 🌐 Streamlit Application (app.py Explained in Detail)
+## 🌐 Streamlit Application 
 
 The `app.py` file transforms the trained model into an interactive web application.
 
 ---
-
-### 🔹 1. Page Configuration
-
-* Sets page title, icon, and layout
-* Enhances UI presentation
+ Enhances UI presentation
 
 ---
 
-### 🔹 2. Background Image Integration
-
-* Converts image into base64
-* Applies full-screen background
-* Enhances visual appeal
-
----
-
-### 🔹 3. Custom UI Styling (Glassmorphism)
-
-* Semi-transparent dark container
-* Improves readability
-* Creates modern UI design
-
----
-
-### 🔹 4. User Input Section
+### 🔹 1. User Input Section
 
 Inputs collected:
 
@@ -222,7 +205,7 @@ Inputs collected:
 
 ---
 
-### 🔹 5. Prediction Pipeline
+### 🔹 2. Prediction Pipeline
 
 * Step 1: Create Input DataFrame
 * Step 2: Apply One-Hot Encoding
@@ -235,7 +218,10 @@ Inputs collected:
 
 ---
 
-### 🔹 6. Smart Output System
+### 🔹 3. Smart Output System
+
+![Dashboard Preview](asset/output2.png)
+
 
 * 🚀 Fast (<30 mins)
 * ⚠️ Moderate (30–60 mins)
